@@ -42,7 +42,7 @@ The project demonstrates practical Excel data analysis, financial KPI calculatio
 - The No Discount category recorded the highest profit margin at 21.86%, while the High Discount category recorded the lowest at 9.07%.
 
 ## Dashboard Preview
-
+![Financial Performance Dashboard](financial-dashboard.png)
 See the dashboard in the PDF file included in this repository.
 
 ## Data Quality
